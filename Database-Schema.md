@@ -51,3 +51,4 @@
 * `songId` references `Songs` table
 
 ![](https://github.com/Dedotsero/react_solo_project/main/images/database_schema.jpg)
+Screenshot 2021-06-21 135430.jpg
