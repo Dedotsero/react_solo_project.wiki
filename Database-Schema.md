@@ -23,7 +23,7 @@
 | createdAt | datetime  | not null | 
 | updatedAt | datetime  | not null | 
 
-* `userId` references `users` table
+* `userId` references `Users` table
 
 ## `Song`
 |column name | data type | details |
@@ -34,8 +34,8 @@
 | createdAt | datetime  | not null | 
 | updatedAt | datetime  | not null | 
 
-* `albumId` references `album` table
-* `userId` references `users` table
+* `albumId` references `Albums` table
+* `userId` references `Users` table
 
 ## `Comment`
 |column name | data type | details |
@@ -45,4 +45,7 @@
 | songId     | integer   | not null, fk |
 | userId     | integer   | not null, fk | 
 | createdAt | datetime  | not null | 
-| updatedAt | datetime  | not null | 
+| updatedAt | datetime  | not null |
+
+* `userId` references `Users` table
+* `songId` references `Songs` table
