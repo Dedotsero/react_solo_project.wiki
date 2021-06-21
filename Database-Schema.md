@@ -50,4 +50,5 @@
 * `userId` references `Users` table
 * `songId` references `Songs` table
 
-![](https://github.com/Dedotsero/react_solo_project/backend/images/main/database_schema.jpg)
+![](https://github.com/Dedotsero/react_solo_project/blob/main/backend/images/database_schema.jpg)
+
